@@ -1,0 +1,7 @@
+require('configs.lsp')
+require('configs.theme')
+require('plugins.cord')
+require('configs.treesitter')
+require('configs.syntax')
+require('configs.explorer')
+require('configs.terminal')
